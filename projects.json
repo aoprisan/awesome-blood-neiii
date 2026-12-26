@@ -200,6 +200,13 @@
       "description": "A WebAssembly workbench that traces exported values to the instructions and file offsets that produced them."
     },
     {
+      "name": "hird-mcp",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/aoprisan/hird/tree/HEAD/blood",
+      "description": "An experimental MCP server that gives coding agents a shared task queue and memory in SQLite, reimplementing the one in hird, which is written in Rust."
+    },
+    {
       "name": "ichor",
       "category": "Programs",
       "subcategory": "Developer Tools",
